@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="boost_background">#0F121B</color>
+    <color name="boost_surface">#1D222F</color>
+    <color name="boost_blue">#2585FF</color>
+    <color name="boost_white">#FFFFFF</color>
+    <color name="boost_gray">#A0A8B7</color>
+</resources>
